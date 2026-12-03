@@ -1,6 +1,6 @@
 {
   "esquema": 2,
-  "atualizado_em": "2026-12-02T06:30:09.132Z",
+  "atualizado_em": "2026-12-03T10:57:31.119Z",
   "taxonomia_versao": 1,
   "dias": [
     {
@@ -1240,6 +1240,13 @@
     },
     {
       "data": "2026-12-02",
+      "status": "falha",
+      "total": 0,
+      "custo_usd": 0,
+      "buscas": 0
+    },
+    {
+      "data": "2026-12-03",
       "status": "falha",
       "total": 0,
       "custo_usd": 0,
