@@ -1,9 +1,9 @@
 {
   "esquema": 2,
-  "data": "2026-12-13",
+  "data": "2026-12-14",
   "status": "falha",
   "modelo": "claude-opus-4-8",
-  "erro": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chxoq42mt2GozozYb6jUv\"}",
+  "erro": "401 {\"type\":\"error\",\"error\":{\"type\":\"authentication_error\",\"message\":\"invalid x-api-key\"},\"request_id\":\"req_011Chzfy7fMXmtSm5X31qF9b\"}",
   "confianca": "baixa",
   "sinais_novos": 0,
   "sinais": [],
@@ -13,5 +13,5 @@
     "tokens_saida": 0,
     "usd": 0
   },
-  "gerado_em": "2026-12-13T00:51:07.078Z"
+  "gerado_em": "2026-12-14T00:29:13.171Z"
 }
